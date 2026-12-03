@@ -30,7 +30,7 @@ GLEAM models multiple companions as independent Keplerian orbits and does not in
 
 ## Getting started
 
-GLEAM requires Python 3, a C compiler, MPI (including `mpicc` and `mpirun`), and Make. NumPy and Matplotlib are needed for the supplied analysis and plotting scripts; some scripts also use pandas. The astrometric simulators have additional dependencies, listed in [SIMULATOR/README.md](SIMULATOR/README.md).
+GLEAM requires Python 3, a C compiler, MPI (including `mpicc` and `mpirun`), and Make. NumPy and Matplotlib are needed for the supplied analysis and plotting scripts; some scripts also use pandas. The astrometric simulators have additional dependencies, listed in [Data_simulator/README.md](Data_simulator/README.md).
 
 Download the repository or clone it with:
 
