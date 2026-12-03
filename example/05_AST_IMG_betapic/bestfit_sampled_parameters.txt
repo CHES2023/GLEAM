@@ -1,0 +1,68 @@
+
+================ BEST-FIT / PLOTTING PARAMETERS ================
+Parameter source used for plot: best-fit
+Model convention: Mass mode only; omega is planet/companion relative-to-star
+Selected best-fit chain file = chains/chain7.dat
+Best statistic (loglike) = 6686.269901
+Approx acceptance rate of last loaded file = 0.22368600
+Mstar_Msun from input.ini = 1.795
+rv_sys_kms from input.ini = 16.84  [not used by lightweight plotting propagation]
+Input use_aberration_model = 1
+t_ref_jd = 2458775.468463647179
+00. P1_days             : plot= 8542.14801956    median= 8550.0384944   -39.5014   +105.058
+01. e1                  : plot= 0.243128133741    median= 0.238960426307   -0.00721595   +0.0521373
+02. Mp1_Mjup            : plot= 14.0408796667    median= 13.6190230091   -0.597081   +1.20772
+03. tau1_frac           : plot= 0.246096377695    median= 0.245974611904   -0.00945597   +0.00267749
+04. omega1_planet_deg   : plot= 186.866226589    median= 186.87504573   -2.42613   +0.974865
+05. cosi1               : plot= 0.0205961021133    median= 0.0198019173141   -0.000739944   +0.000775918
+06. Omega1_deg          : plot= 31.5753026422    median= 31.6160170934   -0.097682   +0.0975089
+07. P2_days             : plot= 1202.49803924    median= 1202.74947445   -6.05803   +6.47224
+08. e2                  : plot= 0.315875651965    median= 0.272502010798   -0.061582   +0.0592318
+09. Mp2_Mjup            : plot= 10.5786728125    median= 10.3529635577   -0.32975   +0.348098
+10. tau2_frac           : plot= 0.0948690259772    median= 0.0859693864426   -0.0319035   +0.0232469
+11. omega2_planet_deg   : plot= 246.020552    median= 250.095773276   -8.23515   +11.6736
+12. cosi2               : plot=-0.0427419959499    median=-0.0332932780221   -0.026209   +0.0260623
+13. Omega2_deg          : plot= 30.7842189416    median= 31.3342271201   -1.5737   +1.59351
+14. dra0_star_mas       : plot= 0.176652626458    median= 0.149961989703   -0.063193   +0.0711569
+15. ddec0_mas           : plot= 0.356163858901    median= 0.281470436544   -0.102571   +0.119091
+16. pmra_star_masyr     : plot= 5.25153693829    median= 5.23877342507   -0.0183566   +0.0423135
+17. pmdec_masyr         : plot= 84.1795066422    median= 84.1578479994   -0.0291131   +0.0707772
+18. plx_mas             : plot= 50.9265995001    median= 50.9267763193   -0.0146323   +0.0145015
+
+================ DERIVED ORBIT SCALES ================
+a1_rel_AU = 9.96347596503; alpha1_rel_mas = 507.4059501; alpha1_star_mas = 3.76074060669
+a2_rel_AU = 2.6945790086; alpha2_rel_mas = 137.225745992; alpha2_star_mas = 0.767687954184
+
+================ AST DIAGNOSTICS ================
+N_ast = 174
+AST chi2_like sum = 314.348783327
+AST RMS residual Δα* (mas) = 0.176184493641
+AST RMS residual Δδ  (mas) = 0.172562601011
+AST residual Δα* range (mas) = [-0.415721, 0.429679]
+AST residual Δδ  range (mas) = [-0.431226, 0.469977]
+max |full model - obs| Δα* (mas) = 0.429679052806
+max |full model - obs| Δδ  (mas) = 0.469976516939
+max |full model - 5p-only| Δα* (mas) = 2.74042274077
+max |full model - 5p-only| Δδ  (mas) = 4.55209113728
+RMS P1 O-C Δα* (mas) = 0.176184486617
+RMS P1 O-C Δδ  (mas) = 0.172562604992
+RMS P2 O-C Δα* (mas) = 0.176184486617
+RMS P2 O-C Δδ  (mas) = 0.172562604992
+
+================ IMG DIAGNOSTICS ================
+N_img_total = 10
+min(d2_min) = 0.0480440898731
+max(d2_min) = 13.6250103128
+count(d2_min < 9.0) = 9
+
+Per-epoch assignment summary:
+epoch   0: 1 detection, row=0, tJD=2457296.360000, obs=(-142.0000,-220.0000) mas, best planet=1, d2_1=0.4318, d2_2=23400.8840
+epoch   1: 1 detection, row=1, tJD=2457356.260000, obs=(-135.0000,-201.0000) mas, best planet=1, d2_1=3.3577, d2_2=6122.2224
+epoch   2: 1 detection, row=2, tJD=2457382.180000, obs=(-132.0000,-196.0000) mas, best planet=1, d2_1=2.5550, d2_2=5024.3419
+epoch   3: 1 detection, row=3, tJD=2457407.120000, obs=(-125.0000,-190.0000) mas, best planet=1, d2_1=0.1334, d2_2=4810.1431
+epoch   4: 1 detection, row=4, tJD=2457474.030000, obs=(-113.0000,-170.0000) mas, best planet=1, d2_1=0.0480, d2_2=15243.2885
+epoch   5: 1 detection, row=5, tJD=2457494.000000, obs=(-109.0000,-165.0000) mas, best planet=1, d2_1=0.7350, d2_2=13960.8946
+epoch   6: 1 detection, row=6, tJD=2457647.390000, obs=(-79.2000,-116.0000) mas, best planet=1, d2_1=3.5190, d2_2=60505.6868
+epoch   7: 1 detection, row=7, tJD=2457675.360000, obs=(-78.2000,-109.0000) mas, best planet=1, d2_1=6.7848, d2_2=37302.8260
+epoch   8: 1 detection, row=8, tJD=2458467.210000, obs=(87.9842,154.3779) mas, best planet=1, d2_1=13.6250, d2_2=73812.4579
+epoch   9: 1 detection, row=9, tJD=2458553.020000, obs=(100.8320,182.6569) mas, best planet=1, d2_1=0.5820, d2_2=545628.7653

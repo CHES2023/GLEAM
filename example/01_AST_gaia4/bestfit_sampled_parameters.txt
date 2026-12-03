@@ -1,0 +1,47 @@
+
+================ AST-ONLY SINGLE-PLANET DIAGNOSTICS ================
+Parameter source used for plot: best-fit
+Model convention: Mass mode only; omega is planet/companion relative-to-star
+Selected best-fit chain file = chains/chain7.dat
+Best statistic (loglike) = 2889.395501
+Approx acceptance rate of last loaded file = 0.23109800
+Mstar_Msun from input.ini = 0.644
+rv_sys_kms from input.ini = -17.348  [not used by lightweight plotting propagation]
+Input use_aberration_model = 1
+t_ref_jd = 2457936.875000000000
+N_ast = 76
+
+================ PARAMETERS ================
+Angular summaries: equivalent (Omega, omega) mapped to Omega in [90, 270) deg;
+omega unwrapped around the mapped best-fit angle before percentile calculation.
+Best-fit plot values retain the original chain convention. Broad or multimodal
+angular posteriors may not be adequately summarized by a single interval.
+00. P1_days             : plot= 592.743355113    median= 582.104350216   -16.4313   +12.0339
+01. e1                  : plot= 0.206509884614    median= 0.201974191285   -0.141762   +0.226351
+02. Mp1_Mjup            : plot= 11.9352386824    median= 11.5720323802   -1.52381   +1.79556
+03. tau1_frac           : plot= 0.0778168961115    median= 0.386523203432   -0.287782   +0.533888
+04. omega1_planet_deg   : plot= 157.341243733    median= 338.016202454   -93.9689   +76.4853
+05. cosi1               : plot=-0.70554453018    median=-0.703539244432   -0.187548   +0.193014
+06. Omega1_deg          : plot= 357.695271682    median= 176.173008016   -19.7838   +19.6168
+07. dra0_star_mas       : plot= 0.0549057264757    median= 0.0420227235809   -0.0688561   +0.0623605
+08. ddec0_mas           : plot= 0.0191625224599    median=-0.0209552745019   -0.0633035   +0.0911222
+09. pmra_star_masyr     : plot=-75.5019761009    median=-75.5185893808   -0.0243247   +0.0236102
+10. pmdec_masyr         : plot= 17.9714592437    median= 17.9637756048   -0.0210052   +0.0209195
+11. plx_mas             : plot= 13.5890823158    median= 13.603380929   -0.0267548   +0.0267593
+
+================ DERIVED ORBIT SCALES ================
+a1_rel_AU = 1.19953478376
+mass ratio Mp/(Mstar+Mp) = 0.0173839278989
+alpha1_rel_mas = 16.3005769172
+alpha1_star_mas = 0.283368053838
+
+================ AST FIT QUALITY ================
+AST chi2_like sum = 135.833766903
+AST RMS O-C Δα* (mas) = 0.151419995483
+AST RMS O-C Δδ  (mas) = 0.192978108633
+AST O-C Δα* range (mas) = [-0.296573, 0.336584]
+AST O-C Δδ  range (mas) = [-0.440455, 0.429046]
+max |observed - 5p baseline| Δα* (mas) = 0.429192048501
+max |observed - 5p baseline| Δδ  (mas) = 0.649270394217
+max |model planet signal| Δα* (mas) = 0.208268133296
+max |model planet signal| Δδ  (mas) = 0.336663020877
