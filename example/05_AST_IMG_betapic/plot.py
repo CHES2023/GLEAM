@@ -68,7 +68,7 @@ OUT_PARAM_TXT = "1ast_img_joint_bestfit_mass5p.txt"
 
 # Chain-processing settings
 NPAR = 19
-BURNIN_FRAC = 0.9
+BURNIN_FRAC = 0.6
 THIN = 1
 STAT_MODE = "loglike"          # your chain convention: column -3 is log-likelihood
 PLOT_PARAM_SOURCE = "bestfit"  # "bestfit" or "median"
